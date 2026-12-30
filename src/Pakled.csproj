@@ -37,6 +37,6 @@
     </Content>
   </ItemGroup>
   <ItemGroup>
-    <PackageReference Include="Autofac" Version="10.0.0" />
+    <PackageReference Include="Autofac" Version="10.1.0" />
   </ItemGroup>
 </Project>
